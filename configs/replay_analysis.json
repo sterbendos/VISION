@@ -1,0 +1,43 @@
+{
+  "runtime": {
+    "max_frames": 5000,
+    "capture_queue_capacity": 6,
+    "frame_skip": 0,
+    "reload_interval_frames": 240
+  },
+  "capture": {
+    "type": "video",
+    "input_path": "data/sample.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps_limit": 0.0,
+    "loop": false
+  },
+  "detection": {
+    "confidence_threshold": 0.35,
+    "scale_factor": 0.75
+  },
+  "tracking": {
+    "max_missed": 18,
+    "min_iou": 0.16,
+    "smoothing_alpha": 0.28,
+    "history_size": 64
+  },
+  "prediction": {
+    "horizon_seconds": 0.08,
+    "aggressiveness": 0.9,
+    "hfov_deg": 90.0,
+    "vfov_deg": 60.0
+  },
+  "renderer": {
+    "enabled": false,
+    "telemetry_mode": false,
+    "window_name": "RTCV Lab - Replay"
+  },
+  "output": {
+    "metrics_csv": "artifacts/benchmarks/replay_metrics.csv",
+    "dataset_dir": "artifacts/datasets/replay_session",
+    "record_dataset": true,
+    "replay_dir": "artifacts/replay/replay_analysis"
+  }
+}

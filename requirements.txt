@@ -1,0 +1,11 @@
+numpy>=1.26
+opencv-python>=4.10
+onnx>=1.16
+onnxruntime-gpu>=1.19
+matplotlib>=3.9
+pandas>=2.2
+plotly>=5.22
+streamlit>=1.37
+ultralytics>=8.2
+tqdm>=4.66
+pyserial>=3.5

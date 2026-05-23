@@ -1,0 +1,43 @@
+{
+  "runtime": {
+    "max_frames": 1200,
+    "capture_queue_capacity": 3,
+    "frame_skip": 1,
+    "reload_interval_frames": 120
+  },
+  "capture": {
+    "type": "video",
+    "input_path": "data/sample.mp4",
+    "width": 960,
+    "height": 540,
+    "fps_limit": 90.0,
+    "loop": true
+  },
+  "detection": {
+    "confidence_threshold": 0.4,
+    "scale_factor": 0.65
+  },
+  "tracking": {
+    "max_missed": 10,
+    "min_iou": 0.2,
+    "smoothing_alpha": 0.4,
+    "history_size": 24
+  },
+  "prediction": {
+    "horizon_seconds": 0.06,
+    "aggressiveness": 0.9,
+    "hfov_deg": 90.0,
+    "vfov_deg": 60.0
+  },
+  "renderer": {
+    "enabled": true,
+    "telemetry_mode": true,
+    "window_name": "RTCV Lab - Low End"
+  },
+  "output": {
+    "metrics_csv": "artifacts/benchmarks/low_end_metrics.csv",
+    "dataset_dir": "artifacts/datasets/low_end_session",
+    "record_dataset": false,
+    "replay_dir": "artifacts/replay/low_end"
+  }
+}

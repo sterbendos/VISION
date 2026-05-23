@@ -1,0 +1,11 @@
+build/
+artifacts/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.onnx
+*.engine
+*.pt
+*.pth
+*.log

@@ -1,0 +1,42 @@
+{
+  "runtime": {
+    "max_frames": 600,
+    "capture_queue_capacity": 4,
+    "frame_skip": 0,
+    "reload_interval_frames": 120
+  },
+  "capture": {
+    "type": "synthetic",
+    "width": 1280,
+    "height": 720,
+    "fps_limit": 144.0,
+    "synthetic_actor_count": 8
+  },
+  "detection": {
+    "confidence_threshold": 0.2,
+    "scale_factor": 1.0
+  },
+  "tracking": {
+    "max_missed": 12,
+    "min_iou": 0.18,
+    "smoothing_alpha": 0.35,
+    "history_size": 32
+  },
+  "prediction": {
+    "horizon_seconds": 0.12,
+    "aggressiveness": 1.05,
+    "hfov_deg": 90.0,
+    "vfov_deg": 60.0
+  },
+  "renderer": {
+    "enabled": true,
+    "telemetry_mode": true,
+    "window_name": "RTCV Lab - Synthetic"
+  },
+  "output": {
+    "metrics_csv": "artifacts/benchmarks/synthetic_metrics.csv",
+    "dataset_dir": "artifacts/datasets/synthetic_session",
+    "record_dataset": false,
+    "replay_dir": "artifacts/replay/synthetic"
+  }
+}

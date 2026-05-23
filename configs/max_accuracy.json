@@ -1,0 +1,43 @@
+{
+  "runtime": {
+    "max_frames": 1000,
+    "capture_queue_capacity": 6,
+    "frame_skip": 0,
+    "reload_interval_frames": 60
+  },
+  "capture": {
+    "type": "video",
+    "input_path": "data/sample.mp4",
+    "width": 1600,
+    "height": 900,
+    "fps_limit": 120.0,
+    "loop": true
+  },
+  "detection": {
+    "confidence_threshold": 0.25,
+    "scale_factor": 1.0
+  },
+  "tracking": {
+    "max_missed": 20,
+    "min_iou": 0.12,
+    "smoothing_alpha": 0.25,
+    "history_size": 96
+  },
+  "prediction": {
+    "horizon_seconds": 0.1,
+    "aggressiveness": 0.95,
+    "hfov_deg": 90.0,
+    "vfov_deg": 60.0
+  },
+  "renderer": {
+    "enabled": true,
+    "telemetry_mode": true,
+    "window_name": "RTCV Lab - Accuracy"
+  },
+  "output": {
+    "metrics_csv": "artifacts/benchmarks/max_accuracy_metrics.csv",
+    "dataset_dir": "artifacts/datasets/max_accuracy_session",
+    "record_dataset": true,
+    "replay_dir": "artifacts/replay/max_accuracy"
+  }
+}
